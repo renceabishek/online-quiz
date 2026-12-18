@@ -1,7 +1,8 @@
 # Render Blueprint: in the Render dashboard choose New > Blueprint and pick this repo.
 services:
   - type: web
-    name: online-quiz
+    name: online-quiz-india
+    region: singapore # closest Render region to students in India
     runtime: node
     plan: free
     buildCommand: npm ci --omit=dev

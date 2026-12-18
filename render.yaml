@@ -1,0 +1,23 @@
+# Render Blueprint: in the Render dashboard choose New > Blueprint and pick this repo.
+services:
+  - type: web
+    name: online-quiz
+    runtime: node
+    plan: free
+    buildCommand: npm ci --omit=dev
+    startCommand: npm start
+    healthCheckPath: /healthz
+    envVars:
+      - key: ADMIN_PASSWORD
+        sync: false # Render asks you for the professor password when you create the service
+      - key: NODE_VERSION
+        value: "22"
+    # The free plan's disk is wiped on every restart or deploy, so saved quizzes
+    # and uploaded media are lost. To keep them, switch to a paid plan and
+    # uncomment the disk below (plus the DATA_DIR variable).
+    # disk:
+    #   name: quiz-data
+    #   mountPath: /var/data
+    #   sizeGB: 1
+    #  - key: DATA_DIR
+    #    value: /var/data

@@ -1,0 +1,449 @@
+{
+  "id": "sample-english-communication",
+  "title": "Sample: English Grammar & Communication",
+  "description": "Built-in test quiz with pictures, audio and video. Use it to check everything works, or play it with your class.",
+  "leaderboardSize": 5,
+  "questions": [
+    {
+      "id": "en-mood",
+      "type": "mood",
+      "prompt": "Before we begin: how confident do you feel about your English today?",
+      "timeLimit": 30,
+      "allowComment": true,
+      "options": [
+        {
+          "id": "en-mood-0",
+          "text": "😎 Very confident"
+        },
+        {
+          "id": "en-mood-1",
+          "text": "🙂 Fairly confident"
+        },
+        {
+          "id": "en-mood-2",
+          "text": "😐 Not sure"
+        },
+        {
+          "id": "en-mood-3",
+          "text": "😟 A bit nervous"
+        },
+        {
+          "id": "en-mood-4",
+          "text": "😰 Very nervous"
+        }
+      ]
+    },
+    {
+      "id": "en-q1",
+      "type": "mcq",
+      "prompt": "She ___ to college by bus every day.",
+      "media": null,
+      "options": [
+        {
+          "id": "en-q1-0",
+          "text": "go"
+        },
+        {
+          "id": "en-q1-1",
+          "text": "goes"
+        },
+        {
+          "id": "en-q1-2",
+          "text": "going"
+        },
+        {
+          "id": "en-q1-3",
+          "text": "gone"
+        }
+      ],
+      "correct": [
+        "en-q1-1"
+      ],
+      "timeLimit": 20,
+      "points": 1000
+    },
+    {
+      "id": "en-q2",
+      "type": "mcq",
+      "prompt": "Look at the picture. Where is the cat?",
+      "media": {
+        "kind": "image",
+        "url": "/samples/english/cat-under-table.png"
+      },
+      "options": [
+        {
+          "id": "en-q2-0",
+          "text": "On the table"
+        },
+        {
+          "id": "en-q2-1",
+          "text": "Under the table"
+        },
+        {
+          "id": "en-q2-2",
+          "text": "In the table"
+        },
+        {
+          "id": "en-q2-3",
+          "text": "Behind the table"
+        }
+      ],
+      "correct": [
+        "en-q2-1"
+      ],
+      "timeLimit": 20,
+      "points": 1000
+    },
+    {
+      "id": "en-q3",
+      "type": "mcq",
+      "prompt": "What time is it?",
+      "media": {
+        "kind": "image",
+        "url": "/samples/english/clock-9-15.png"
+      },
+      "options": [
+        {
+          "id": "en-q3-0",
+          "text": "It’s a quarter to nine"
+        },
+        {
+          "id": "en-q3-1",
+          "text": "It’s a quarter past nine"
+        },
+        {
+          "id": "en-q3-2",
+          "text": "It’s half past nine"
+        },
+        {
+          "id": "en-q3-3",
+          "text": "It’s nine o’clock"
+        }
+      ],
+      "correct": [
+        "en-q3-1"
+      ],
+      "timeLimit": 20,
+      "points": 1000
+    },
+    {
+      "id": "en-q4",
+      "type": "mcq",
+      "prompt": "This notice has a grammar mistake. Which word is wrong?",
+      "media": {
+        "kind": "image",
+        "url": "/samples/english/shop-notice.png"
+      },
+      "options": [
+        {
+          "id": "en-q4-0",
+          "text": "shop"
+        },
+        {
+          "id": "en-q4-1",
+          "text": "are"
+        },
+        {
+          "id": "en-q4-2",
+          "text": "closed"
+        },
+        {
+          "id": "en-q4-3",
+          "text": "Sundays"
+        }
+      ],
+      "correct": [
+        "en-q4-1"
+      ],
+      "timeLimit": 25,
+      "points": 1000
+    },
+    {
+      "id": "en-q5",
+      "type": "mcq",
+      "prompt": "🎧 Listen to the conversation. What time does the train leave?",
+      "media": {
+        "kind": "audio",
+        "url": "/samples/english/train.m4a"
+      },
+      "options": [
+        {
+          "id": "en-q5-0",
+          "text": "9:15"
+        },
+        {
+          "id": "en-q5-1",
+          "text": "9:45"
+        },
+        {
+          "id": "en-q5-2",
+          "text": "10:15"
+        },
+        {
+          "id": "en-q5-3",
+          "text": "10:45"
+        }
+      ],
+      "correct": [
+        "en-q5-1"
+      ],
+      "timeLimit": 45,
+      "points": 1000
+    },
+    {
+      "id": "en-q6",
+      "type": "text",
+      "prompt": "🎧 Listen and type the word you hear.",
+      "media": {
+        "kind": "audio",
+        "url": "/samples/english/spelling.m4a"
+      },
+      "acceptedAnswers": [
+        "necessary"
+      ],
+      "timeLimit": 45,
+      "points": 1000
+    },
+    {
+      "id": "en-q7",
+      "type": "mcq",
+      "prompt": "🎧 Listen. What is the speaker doing?",
+      "media": {
+        "kind": "audio",
+        "url": "/samples/english/request.m4a"
+      },
+      "options": [
+        {
+          "id": "en-q7-0",
+          "text": "Giving an order"
+        },
+        {
+          "id": "en-q7-1",
+          "text": "Making a polite request"
+        },
+        {
+          "id": "en-q7-2",
+          "text": "Complaining"
+        },
+        {
+          "id": "en-q7-3",
+          "text": "Apologising"
+        }
+      ],
+      "correct": [
+        "en-q7-1"
+      ],
+      "timeLimit": 35,
+      "points": 1000
+    },
+    {
+      "id": "en-q8",
+      "type": "mcq",
+      "prompt": "🎬 Watch the video. Where does Priya live now?",
+      "media": {
+        "kind": "video",
+        "url": "/samples/english/introductions.mp4"
+      },
+      "options": [
+        {
+          "id": "en-q8-0",
+          "text": "Chennai"
+        },
+        {
+          "id": "en-q8-1",
+          "text": "Bangalore"
+        },
+        {
+          "id": "en-q8-2",
+          "text": "Mumbai"
+        },
+        {
+          "id": "en-q8-3",
+          "text": "Delhi"
+        }
+      ],
+      "correct": [
+        "en-q8-1"
+      ],
+      "timeLimit": 50,
+      "points": 1000
+    },
+    {
+      "id": "en-q9",
+      "type": "mcq",
+      "prompt": "🎬 Watch the video. How does Ananya feel?",
+      "media": {
+        "kind": "video",
+        "url": "/samples/english/good-news.mp4"
+      },
+      "options": [
+        {
+          "id": "en-q9-0",
+          "text": "Nervous"
+        },
+        {
+          "id": "en-q9-1",
+          "text": "Disappointed"
+        },
+        {
+          "id": "en-q9-2",
+          "text": "Delighted"
+        },
+        {
+          "id": "en-q9-3",
+          "text": "Bored"
+        }
+      ],
+      "correct": [
+        "en-q9-2"
+      ],
+      "timeLimit": 40,
+      "points": 1000
+    },
+    {
+      "id": "en-q10",
+      "type": "text",
+      "prompt": "Type the past tense of the verb “go”.",
+      "media": null,
+      "acceptedAnswers": [
+        "went"
+      ],
+      "timeLimit": 20,
+      "points": 1000
+    },
+    {
+      "id": "en-q11",
+      "type": "text",
+      "prompt": "This word is spelled wrongly: “recieve”. Type the correct spelling.",
+      "media": null,
+      "acceptedAnswers": [
+        "receive"
+      ],
+      "timeLimit": 25,
+      "points": 1000
+    },
+    {
+      "id": "en-q12",
+      "type": "mcq",
+      "prompt": "What does “It’s raining cats and dogs” mean?",
+      "media": null,
+      "options": [
+        {
+          "id": "en-q12-0",
+          "text": "Animals are falling from the sky"
+        },
+        {
+          "id": "en-q12-1",
+          "text": "It is raining very heavily"
+        },
+        {
+          "id": "en-q12-2",
+          "text": "It is a little cloudy"
+        },
+        {
+          "id": "en-q12-3",
+          "text": "Pets don’t like the rain"
+        }
+      ],
+      "correct": [
+        "en-q12-1"
+      ],
+      "timeLimit": 20,
+      "points": 1000
+    },
+    {
+      "id": "en-q13",
+      "type": "mcq",
+      "prompt": "Which is the best way to start a formal email to your professor?",
+      "media": null,
+      "options": [
+        {
+          "id": "en-q13-0",
+          "text": "Hey prof,"
+        },
+        {
+          "id": "en-q13-1",
+          "text": "Dear Professor Sharma,"
+        },
+        {
+          "id": "en-q13-2",
+          "text": "Yo! What’s up?"
+        },
+        {
+          "id": "en-q13-3",
+          "text": "Hi buddy,"
+        }
+      ],
+      "correct": [
+        "en-q13-1"
+      ],
+      "timeLimit": 20,
+      "points": 1000
+    },
+    {
+      "id": "en-q14",
+      "type": "mcq",
+      "prompt": "Choose the correct sentence.",
+      "media": null,
+      "options": [
+        {
+          "id": "en-q14-0",
+          "text": "If I will see him, I tell him."
+        },
+        {
+          "id": "en-q14-1",
+          "text": "If I see him, I will tell him."
+        },
+        {
+          "id": "en-q14-2",
+          "text": "If I saw him, I will tell him."
+        },
+        {
+          "id": "en-q14-3",
+          "text": "If I see him, I told him."
+        }
+      ],
+      "correct": [
+        "en-q14-1"
+      ],
+      "timeLimit": 25,
+      "points": 1000
+    },
+    {
+      "id": "en-poll",
+      "type": "poll",
+      "prompt": "Which English skill do you want to practise more?",
+      "anonymous": true,
+      "timeLimit": 30,
+      "options": [
+        {
+          "id": "en-poll-0",
+          "text": "🗣️ Speaking"
+        },
+        {
+          "id": "en-poll-1",
+          "text": "👂 Listening"
+        },
+        {
+          "id": "en-poll-2",
+          "text": "📖 Reading"
+        },
+        {
+          "id": "en-poll-3",
+          "text": "✍️ Writing"
+        },
+        {
+          "id": "en-poll-4",
+          "text": "📐 Grammar"
+        }
+      ]
+    },
+    {
+      "id": "en-open",
+      "type": "open",
+      "prompt": "Write one sentence about what you did last weekend. Use the past tense!",
+      "anonymous": false,
+      "timeLimit": 90
+    }
+  ]
+}

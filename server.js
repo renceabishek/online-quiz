@@ -27,6 +27,7 @@ if (!ADMIN_PASSWORD) {
 
 fs.mkdirSync(UPLOAD_DIR, { recursive: true });
 const store = new QuizStore(DATA_DIR);
+store.seedSamples(path.join(__dirname, 'samples'));
 
 const app = express();
 app.set('trust proxy', 1);

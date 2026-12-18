@@ -161,3 +161,23 @@ test('quiz validation rejects broken questions', () => {
     options: [{ id: '1', text: 'a' }, { id: '2', text: 'b' }], correct: ['1'] }] });
   assert.strictEqual(q.questions[0].media, null);
 });
+
+test('built-in sample quizzes are valid and their media files exist', () => {
+  const fs = require('fs');
+  const path = require('path');
+  const os = require('os');
+  const { QuizStore } = require('../src/store');
+  const store = new QuizStore(fs.mkdtempSync(path.join(os.tmpdir(), 'quiz-seed-')));
+  assert.ok(store.seedSamples(path.join(__dirname, '..', 'samples')) >= 1);
+  const quiz = store.get('sample-english-communication');
+  assert.ok(quiz, 'English sample quiz is seeded');
+  const kinds = new Set();
+  for (const q of quiz.questions) {
+    if (!q.media) continue;
+    assert.ok(q.media, `${q.id} media kept`);
+    kinds.add(q.media.kind);
+    assert.ok(fs.existsSync(path.join(__dirname, '..', 'public', q.media.url)), `${q.media.url} exists`);
+  }
+  assert.deepStrictEqual([...kinds].sort(), ['audio', 'image', 'video']);
+  assert.strictEqual(store.seedSamples(path.join(__dirname, '..', 'samples')), 0, 'seeding twice adds nothing');
+});

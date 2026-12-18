@@ -31,8 +31,9 @@ function normalizeMedia(m) {
   const kind = MEDIA_KINDS.includes(m.kind) ? m.kind : null;
   const url = str(m.url, 2000);
   if (!kind || !url) return null;
-  // Only our own uploads or http(s) links: never javascript: or data: URLs.
-  if (!url.startsWith('/uploads/') && !/^https?:\/\//i.test(url)) return null;
+  // Only our own uploads, built-in sample media or http(s) links: never javascript: or data: URLs.
+  if (!/^\/(uploads|samples)\/[\w./-]+$/.test(url) && !/^https?:\/\//i.test(url)) return null;
+  if (url.includes('..')) return null;
   return { kind, url };
 }
 

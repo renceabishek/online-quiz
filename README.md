@@ -21,6 +21,14 @@ A real-time classroom quiz for a professor and ~100 students.
 - **Scoring:** a correct answer is worth 50–100% of the question's points, more for faster answers. Overall standings, a final podium and a CSV export of every student's score are included.
 - **Reliable on phones:** students who lose connection rejoin automatically with their score. The professor can remove a player by clicking their name. Correct answers are never sent to students before the reveal.
 
+## Built-in sample quiz
+
+**Sample: English Grammar & Communication** (`samples/english-grammar-communication.json`) loads automatically on startup. It has 17 questions and uses every feature: an opening mood check; grammar, vocabulary and idiom multiple choice; picture questions; listening questions with audio; video questions; typed answers; an anonymous poll; and an open answer. Its media files are in `public/samples/english/`.
+
+Because it ships with the code, it comes back after a restart even on Render's free plan. If you delete it, it returns on the next restart. If you edit it, your changes last only until the next restart, so use **Copy** first and edit the copy (and export that copy to keep it).
+
+To add more built-in quizzes, put another quiz JSON file with a fixed `"id"` in `samples/`.
+
 ## Run locally
 
 ```bash

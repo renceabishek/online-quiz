@@ -19,6 +19,25 @@ class QuizStore {
     }
   }
 
+  /**
+   * Adds the built-in sample quizzes (samples/*.json) that aren't stored yet.
+   * They ship with the code, so they come back even after the free Render
+   * plan wipes the disk on a restart.
+   */
+  seedSamples(samplesDir) {
+    if (!fs.existsSync(samplesDir)) return 0;
+    let added = 0;
+    for (const file of fs.readdirSync(samplesDir).filter((f) => f.endsWith('.json')).sort()) {
+      const raw = JSON.parse(fs.readFileSync(path.join(samplesDir, file), 'utf8'));
+      if (!raw.id || this.quizzes.has(raw.id)) continue;
+      const now = new Date().toISOString();
+      this.quizzes.set(raw.id, { ...normalizeQuiz(raw), id: raw.id, createdAt: now, updatedAt: now });
+      added += 1;
+    }
+    if (added) this.persist();
+    return added;
+  }
+
   persist() {
     const tmp = this.file + '.tmp';
     fs.writeFileSync(tmp, JSON.stringify([...this.quizzes.values()], null, 2));
